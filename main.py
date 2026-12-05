@@ -22,9 +22,9 @@ Variations
 - Tomato-feta: 4 halved cherry tomatoes, 20 g feta for cheese, basil and lemon.
 
 Tips (fluffy, golden, never rubbery)
-1. Low heat after stirring: high heat squeezes water out, toughens eggs.
+1. Low heat after stirring: high heat toughens eggs.
 2. Out while the top shines; carryover heat finishes it.
-3. Salt early, rest 1 min: salt relaxes proteins, curds stay tender.
+3. Salt early, rest 1 min: curds stay tender.
 """
 
 
